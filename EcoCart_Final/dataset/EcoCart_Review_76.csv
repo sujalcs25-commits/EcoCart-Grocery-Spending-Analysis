@@ -1,0 +1,77 @@
+Respondent_ID,Age_Group,Student_or_Working,Primary_Platform,Most_Purchased_Category,Purchase_Type,Uses_Discounts,Delivery_Fee_Awareness,Packaging_Concern,Orders_Per_Month,Average_Order_Value_INR,Monthly_QuickCommerce_Spend_INR,Monthly_Grocery_Budget_INR,Monthly_Total_Grocery_Spend_INR,Satisfaction_Rating,Monthly_Budget_Exceeded
+1,18-24,Student,Zepto,snacks and beverages,both,Always,Always,Neutral,4,170,500,200,500,3,Yes
+2,18-24,Student,Multiple,Dairy products,planned,Always,Always,Very Concerned,6,150,500,500,1000,5,Yes
+3,18-24,Student,Zepto;Swiggy Instamart,snacks and beverages,both,Often,Always,Somewhat,4,120,300,500,500,4,No
+5,18-24,Student,Zepto,snacks and beverages,planned,Sometimes,Sometimes,Somewhat,3,200,700,500,2000,3,Yes
+6,18-24,Student,Blinkit;Zepto;Swiggy Instamart,snacks and beverages,both,Often,Always,Somewhat,4,200,1000,2000,2000,5,No
+7,18-24,Student,Multiple,packaged foods and other,planned,Always,Always,Very Concerned,8,120,500,500,600,5,Yes
+8,18-24,Student,Blinkit;Zepto;Swiggy Instamart;Bigbasket,snacks and beverages,both,Often,Always,Somewhat,3,200,2500,3000,5000,4,Yes
+9,18-24,Student,Blinkit,snacks and beverages,both,Always,Always,Neutral,2,100,400,500,500,4,No
+10,18-24,Student,Multiple,Fruits and Vegetables,both,Always,Always,Very Concerned,7,130,1200,1000,3000,3,Yes
+11,18-24,Student,Zepto;Swiggy Instamart;Bigbasket,Fruits and Vegetables,both,Always,Always,Very Concerned,5,250,2000,1000,2500,4,Yes
+12,18-24,Student,Blinkit,Dairy products,impulse,Often,Always,Somewhat,2,200,200,100,4000,4,Yes
+13,18-24,Employed,Blinkit;Zepto;Swiggy Instamart,packaged foods and other,both,Sometimes,Sometimes,Neutral,12,100,1500,2000,5000,3,Yes
+18,18-24,Student,Blinkit;Zepto;Swiggy Instamart;Bigbasket,snacks and beverages,both,Always,Always,Neutral,10,150,1500,1500,2000,4,Yes
+19,18-24,Student,Multiple,Dairy products,planned,Often,Always,Very Concerned,4,150,600,500,800,4,Yes
+20,18-24,Student,Multiple,packaged foods and other,both,Often,Often,Somewhat,10,200,1000,1500,1200,4,No
+24,18-24,Student,Multiple,Fruits and Vegetables,planned,Always,Always,Somewhat,3,209,500,1000,1000,5,No
+25,18-24,Student,Multiple,packaged foods and other,planned,Sometimes,Always,Somewhat,4,250,1000,1000,1000,3,No
+26,18-24,Student,Multiple,packaged foods and other,both,Often,Often,Somewhat,10,200,1500,2000,2000,5,No
+27,25-35,Employed,Multiple,snacks and beverages,both,Often,Often,Neutral,12,200,2500,3000,5000,5,Yes
+28,18-24,Student,Zepto;Swiggy Instamart;Bigbasket,Dairy products,planned,Sometimes,Always,Very Concerned,5,400,2000,1600,2000,4,Yes
+29,25-35,Employed,Multiple,packaged foods and other,planned,Always,Often,Very Concerned,12,250,3000,3500,3500,5,No
+31,18-24,Student,Blinkit,snacks and beverages,both,Often,Always,Neutral,2,200,400,1600,1900,5,Yes
+32,18-24,Student,Zepto,Fruits and Vegetables,both,Always,Always,Neutral,5,400,2000,3600,4000,4,Yes
+33,18-24,Student,Multiple,Dairy products,planned,Often,Always,Neutral,8,200,1600,2100,2600,4,Yes
+34,18-24,Student,Multiple,snacks and beverages,both,Sometimes,Always,Somewhat,12,150,1800,2800,2800,3,No
+35,18-24,Student,Blinkit,packaged foods and other,planned,Always,Always,Somewhat,3,250,750,2000,1750,5,No
+36,18-24,Student,Blinkit,snacks and beverages,both,Always,Always,Somewhat,14,200,2800,5400,4800,2,No
+38,25-35,Employed,Zepto,snacks and beverages,both,Sometimes,Often,Neutral,3,200,600,1900,2100,4,Yes
+39,18-24,Student,Multiple,snacks and beverages,both,Always,Always,Somewhat,2,250,500,1500,1500,4,No
+40,18-24,Employed,Multiple,Fruits and Vegetables,impulse,Often,Often,Somewhat,14,250,3500,4300,4000,4,No
+41,18-24,Employed,Blinkit,Fruits and Vegetables,both,Always,Always,Neutral,3,250,750,1600,1750,5,Yes
+42,18-24,Student,Zepto,Dairy products,planned,Often,Always,Neutral,4,100,400,1300,1400,3,Yes
+43,18-24,Student,Multiple,packaged foods and other,impulse,Always,Always,Somewhat,6,170,1020,1500,1220,5,No
+44,18-24,Student,Zepto,packaged foods and other,planned,Sometimes,Always,Somewhat,4,170,680,3300,2680,5,No
+45,18-24,Student,Blinkit;Zepto;Swiggy Instamart,Dairy products,both,Always,Often,Somewhat,12,100,1200,2400,2700,3,Yes
+46,18-24,Employed,Zepto;Swiggy Instamart;Bigbasket,Fruits and Vegetables,both,Always,Always,Somewhat,2,120,240,500,440,3,No
+47,18-24,Student,Multiple,Dairy products,planned,Often,Often,Somewhat,4,200,800,3000,2800,3,No
+48,25-35,Employed,Zepto,Fruits and Vegetables,impulse,Always,Sometimes,Somewhat,2,170,340,2400,2340,4,No
+49,18-24,Student,Zepto,Fruits and Vegetables,impulse,Sometimes,Always,Neutral,10,120,1200,3500,2700,1,No
+50,18-24,Student,Zepto,snacks and beverages,planned,Often,Always,Somewhat,4,400,1600,2200,2100,4,No
+51,18-24,Employed,Zepto,snacks and beverages,planned,Always,Always,Very Concerned,4,200,800,1600,1800,3,Yes
+52,25-35,Employed,Multiple,snacks and beverages,both,Always,Always,Somewhat,4,150,600,3300,2600,2,No
+53,18-24,Student,Multiple,Dairy products,both,Sometimes,Sometimes,Somewhat,5,250,1250,2200,2250,3,Yes
+54,18-24,Student,Blinkit,Fruits and Vegetables,both,Always,Often,Somewhat,8,250,2000,3100,4000,5,Yes
+56,25-35,Employed,Multiple,Fruits and Vegetables,both,Often,Always,Somewhat,12,200,2400,4300,3900,4,No
+57,18-24,Student,Zepto;Swiggy Instamart;Bigbasket,Dairy products,planned,Often,Always,Very Concerned,5,170,850,1000,1050,5,Yes
+58,18-24,Student,Zepto,Dairy products,both,Often,Sometimes,Somewhat,6,200,1200,2500,2700,4,Yes
+59,18-24,Student,Zepto;Swiggy Instamart;Bigbasket,packaged foods and other,planned,Often,Often,Neutral,8,100,800,1500,1800,5,Yes
+60,18-24,Student,Zepto,Dairy products,planned,Often,Always,Neutral,2,100,200,1000,1200,5,Yes
+62,25-35,Employed,Multiple,Fruits and Vegetables,both,Always,Sometimes,Very Concerned,12,300,3600,4400,4600,4,Yes
+64,18-24,Student,Blinkit,Dairy products,planned,Always,Always,Very Concerned,6,250,1500,1100,1500,3,Yes
+67,18-24,Student,Swiggy Instamart,packaged foods and other,both,Sometimes,Sometimes,Neutral,12,250,3000,4400,5000,4,Yes
+68,25-35,Employed,Blinkit,snacks and beverages,planned,Often,Sometimes,Somewhat,6,100,600,900,1100,5,Yes
+69,18-24,Student,Multiple,packaged foods and other,planned,Always,Sometimes,Neutral,2,300,600,1700,1600,3,No
+72,18-24,Student,Multiple,Fruits and Vegetables,planned,Always,Always,Very Concerned,5,250,1250,3200,3250,4,Yes
+73,18-24,Student,Zepto,Dairy products,both,Sometimes,Always,Very Concerned,5,250,1250,2500,2250,4,No
+74,18-24,Student,Blinkit,packaged foods and other,both,Sometimes,Always,Neutral,12,300,3600,5800,4600,4,No
+75,18-24,Student,Blinkit,snacks and beverages,both,Always,Often,Somewhat,12,400,4800,5700,6300,5,Yes
+76,25-35,Employed,Multiple,snacks and beverages,both,Sometimes,Sometimes,Neutral,5,170,850,2500,2350,3,No
+77,18-24,Student,Multiple,Dairy products,both,Always,Always,Neutral,10,170,1700,2800,3700,5,Yes
+79,18-24,Employed,Blinkit,snacks and beverages,planned,Often,Always,Somewhat,14,100,1400,2200,2400,5,Yes
+80,18-24,Student,Blinkit,packaged foods and other,both,Always,Often,Very Concerned,5,300,1500,2300,3000,5,Yes
+81,25-35,Employed,Swiggy Instamart,packaged foods and other,both,Often,Always,Somewhat,5,200,1000,1600,1500,4,No
+82,25-35,Employed,Multiple,snacks and beverages,both,Sometimes,Always,Somewhat,8,250,2000,2300,2500,4,Yes
+83,18-24,Student,Zepto,Dairy products,both,Often,Sometimes,Neutral,3,300,900,2500,1900,5,No
+84,18-24,Employed,Zepto,Dairy products,planned,Sometimes,Sometimes,Somewhat,2,120,240,1200,1240,5,Yes
+85,18-24,Student,Blinkit,snacks and beverages,impulse,Often,Sometimes,Very Concerned,2,120,240,500,440,5,No
+86,18-24,Student,Multiple,packaged foods and other,both,Always,Always,Very Concerned,6,400,2400,3100,2600,5,No
+87,18-24,Employed,Multiple,packaged foods and other,planned,Sometimes,Always,Very Concerned,10,300,3000,2700,3500,4,Yes
+89,18-24,Employed,Zepto,snacks and beverages,planned,Never,Always,Very Concerned,12,120,1440,2800,2940,3,Yes
+90,18-24,Employed,Blinkit;Zepto;Swiggy Instamart,Dairy products,both,Always,Always,Somewhat,12,300,3600,4900,5100,3,Yes
+91,18-24,Student,Zepto;Swiggy Instamart;Bigbasket,Fruits and Vegetables,planned,Often,Always,Neutral,14,250,3500,5400,5500,3,Yes
+92,18-24,Employed,Zepto,Dairy products,both,Always,Always,Somewhat,4,200,800,3000,2800,5,No
+93,18-24,Student,Blinkit,packaged foods and other,impulse,Often,Often,Neutral,4,400,1600,2600,2600,5,No
+94,18-24,Student,Blinkit,Dairy products,both,Always,Sometimes,Somewhat,4,100,400,1100,900,2,No
+95,18-24,Student,Multiple,Dairy products,both,Always,Always,Very Concerned,14,200,2800,2800,3000,3,Yes
